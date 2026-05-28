@@ -1,8 +1,0 @@
-class Carro extends Vehiculo {
-    puertas: number;
-    transmision: string;
-
-    encender(): string {
-        return "El carro esta encendido..";
-    }
-}

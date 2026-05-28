@@ -1,4 +1,0 @@
-class Vehiculo {
-    marca: string;
-    color: string;
-}
