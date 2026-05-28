@@ -1,0 +1,8 @@
+class Moto extendeds Vehiculo {
+    cilindrada: number;
+    modelo: string;
+
+    acelerar(): string {
+        return "La moto esta acelerando";
+        }
+    }
